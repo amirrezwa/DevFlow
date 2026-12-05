@@ -1,0 +1,15 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ title }}</title>
+</head>
+<body>
+    {% if is_authenticated %}
+    <h2>Welcome back!</h2>
+{% else %}
+    <h2>Please login</h2>
+{% endif %}
+</body>
+</html>
